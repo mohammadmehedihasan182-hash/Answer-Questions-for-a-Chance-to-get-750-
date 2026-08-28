@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Get $750 Reward Landing Page</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    body {
+      background-color: #ffffff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    /* Header Section */
+    .hero-header {
+      width: 100%;
+      height: 220px;
+      background: #0d121c;
+      background-image: 
+        radial-gradient(circle at 50% 100%, rgba(57, 181, 74, 0.15), transparent 70%),
+        linear-gradient(90deg, 
+          transparent 0%, 
+          rgba(0, 102, 255, 0.2) 20%, 
+          rgba(57, 181, 74, 0.3) 50%, 
+          rgba(0, 102, 255, 0.2) 80%, 
+          transparent 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+
+    .top-bar {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 15px;
+    }
+
+    .logo {
+      font-weight: 800;
+      font-size: 14px;
+      color: #ffffff;
+      border: 2px solid #ffffff;
+      padding: 2px 6px;
+      letter-spacing: 1px;
+    }
+
+    .badge {
+      background-color: #27ae60;
+      color: #ffffff;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .main-title {
+      color: #ffffff;
+      font-size: 42px;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+    }
+
+    /* Main Content Container */
+    .container {
+      width: 100%;
+      max-width: 480px;
+      padding: 30px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    /* Progress Bar */
+    .progress-container {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      margin-bottom: 35px;
+    }
+
+    .progress-bars {
+      flex: 1;
+      display: flex;
+      gap: 8px;
+    }
+
+    .bar-segment {
+      height: 4px;
+      flex: 1;
+      background-color: #e5e9f2;
+      border-radius: 2px;
+    }
+
+    .bar-segment.active {
+      background-color: #2563eb;
+    }
+
+    .question-count {
+      font-size: 12px;
+      color: #6b7280;
+      font-weight: 500;
+      white-space: nowrap;
+    }
+
+    /* Question Box */
+    .question-title {
+      font-size: 20px;
+      font-weight: 700;
+      color: #111827;
+      margin-bottom: 25px;
+      text-align: center;
+    }
+
+    .options-container {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .option-btn {
+      width: 100%;
+      padding: 16px 24px;
+      background-color: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      cursor: pointer;
+      font-size: 16px;
+      font-weight: 700;
+      color: #0f172a;
+      transition: all 0.2s ease;
+    }
+
+    .option-btn:hover {
+      background-color: #f1f5f9;
+      border-color: #cbd5e1;
+    }
+
+    .option-btn svg {
+      width: 22px;
+      height: 22px;
+      fill: none;
+      stroke: #2563eb;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    /* Thank You State */
+    .thank-you-box {
+      text-align: center;
+      padding: 20px 0;
+    }
+
+    .thank-you-box h2 {
+      font-size: 24px;
+      color: #111827;
+      margin-bottom: 10px;
+    }
+
+    .claim-btn {
+      margin-top: 15px;
+      padding: 14px 30px;
+      background-color: #2563eb;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Hero Section -->
+  <header class="hero-header">
+    <div class="top-bar">
+      <div class="logo">UP LVL</div>
+      <div class="badge">
+        ⚡ Act now rewards are moving fast!
+      </div>
+    </div>
+    <h1 class="main-title">Get $750</h1>
+  </header>
+
+  <!-- Content Section -->
+  <main class="container">
+    
+    <!-- Progress Indicator -->
+    <div class="progress-container">
+      <div class="progress-bars">
+        <div class="bar-segment active" id="bar-1"></div>
+        <div class="bar-segment" id="bar-2"></div>
+        <div class="bar-segment" id="bar-3"></div>
+      </div>
+      <div class="question-count" id="question-count-text">Question 1 of 3</div>
+    </div>
+
+    <!-- Dynamic Questions Container -->
+    <div id="survey-box" style="width: 100%;">
+      <h2 class="question-title" id="question-text">Do you like to shop online?</h2>
+
+      <div class="options-container">
+        <button class="option-btn" onclick="nextQuestion()">
+          <svg viewBox="0 0 24 24">
+            <path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"></path>
+          </svg>
+          Yes
+        </button>
+
+        <button class="option-btn" onclick="nextQuestion()">
+          <svg viewBox="0 0 24 24">
+            <path d="M10 15v4a3 3 0 0 0 3 3l4-9V2H5.72a2 2 0 0 0-2 1.7l-1.38 9a2 2 0 0 0 2 2.3zm7-13h3a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2h-3"></path>
+          </svg>
+          No
+        </button>
+      </div>
+    </div>
+
+    <!-- Final Step Screen (Hidden initially) -->
+    <div id="completion-box" class="thank-you-box hidden">
+      <h2>Congratulations! 🎉</h2>
+      <p style="color: #4b5563; margin-bottom: 15px;">You qualified for the $750 reward opportunity.</p>
+      <button class="claim-btn">Claim Your Reward</button>
+    </div>
+
+  </main>
+
+  <script>
+    const questions = [
+      "Do you like to shop online?",
+      "How often do you shop on your smartphone?",
+      "Would you like to claim your $750 reward now?"
+    ];
+
+    let currentStep = 0;
+
+    function nextQuestion() {
+      currentStep++;
+
+      if (currentStep < questions.length) {
+        // Update question text
+        document.getElementById("question-text").innerText = questions[currentStep];
+        
+        // Update step counter text
+        document.getElementById("question-count-text").innerText = `Question ${currentStep + 1} of 3`;
+        
+        // Update progress bar
+        document.getElementById(`bar-${currentStep + 1}`).classList.add("active");
+      } else {
+        // Hide Survey and show final offer
+        document.getElementById("survey-box").classList.add("hidden");
+        document.querySelector(".progress-container").classList.add("hidden");
+        document.getElementById("completion-box").classList.remove("hidden");
+      }
+    }
+  </script>
+</body>
+</html>
